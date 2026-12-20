@@ -265,6 +265,7 @@ All guides are published and maintained by the engineering and editorial team at
 | **[Affiliate Marketing Guide for Technical Publishers](https://growthniq.com/affiliate-marketing-for-bloggers/)** | FTC-compliant product reviews, comparison matrices, and conversion-focused architecture |
 | **[How to Sell Digital Products &amp; Developer Assets Online](https://growthniq.com/sell-digital-products-on-blog/)** | Licensing, checkout infrastructure, and monetizing audience trust with first-party products |
 | **[Building &amp; Scaling Digital Product Funnels on WordPress](https://growthniq.com/sell-digital-products-blog/)** | High-converting product landing pages, automated delivery, and recurring revenue systems |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
